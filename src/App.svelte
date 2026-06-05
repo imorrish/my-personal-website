@@ -35,6 +35,48 @@
   </div>
 </section>
 
+<section id="experience">
+  <div class="experience-container">
+    <h2 class="section-title">Professional Journey</h2>
+    <p>A chronological progression of my career in ICT.</p>
+    <ul class="experience-list">
+      <li class="experience-item">
+        <span class="item-label">Recent</span>
+        <span class="item-content">Information Leadership</span>
+      </li>
+      <li class="experience-item">
+        <span class="item-label"></span>
+        <span class="item-content">Microsoft</span>
+      </li>
+      <li class="experience-item">
+        <span class="item-label"></span>
+        <span class="item-content">Advantage Group</span>
+      </li>
+      <li class="experience-item">
+        <span class="item-label"></span>
+        <span class="item-content">Glacier Systems</span>
+      </li>
+      <li class="experience-item">
+        <span class="item-label"></span>
+        <span class="item-content">ABComputers</span>
+      </li>
+      <li class="experience-item">
+        <span class="item-label"></span>
+        <span class="item-content">Marine Air Systems</span>
+      </li>
+      <li class="experience-item">
+        <span class="item-label"></span>
+        <span class="item-content">Digital Equipment Corporation (DEC)</span>
+      </li>
+      <li class="experience-item">
+        <span class="item-label"></span>
+        <span class="item-content">Department of Scientific and Industrial Research (DSIR)</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
 <div class="ticks"></div>
 
 <section id="next-steps">

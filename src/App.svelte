@@ -12,7 +12,7 @@
   <div class="content-block">
     <h1 class="section-title">Professional Summary</h1>
     <p>
-      With over 4..'With over 45 years of experience in ICT, covering a broad range of technologies and industries, 
+      With over 45 years of experience in ICT, covering a broad range of technologies and industries, 
       I have spent the last 24 years specializing in SharePoint and information management solutions.
     </p>
     <p>
@@ -72,10 +72,7 @@
         <h2 class="section-title">Connect with me</h2>
         <p class="section-subtitle">Let's connect on professional platforms</p>
         <div class="list-container">
-          <a href="https://web.archive.org/web/*/http://wshfaq.com" target="_blank" class="list-item">
-            <span class="item-content">WSHFAQ.com (Wayback)</span>
-          </a>
-          <a href="https://www.linkedin.com/in/ian-morrish-7578b510" target="_blank" class="list-item">
+          <a href="https://www.linkedin.com/in/ian-morrish-7s78b510" target="_blank" class="list-item">
             <span class="item-content">LinkedIn</span>
           </a>
         </div>
@@ -85,6 +82,10 @@
         <h2 class="section-title">Resources & Publications</h2>
         <p class="section-subtitle">Explore my professional works and publications</p>
         <div class="list-container">
+          <a href="https://web.archive.org/web/*/http://wshfaq.com" target="_blank" class="list-item">
+            <span class="item-label">Wayback</span>
+            <span class="item-content">WSHFAQ.com</span>
+          </a>
           <a href="https://web.archive.org/web/*/http://wssdemo.com" target="_blank" class="list-item">
             <span class="item-label">Resource</span>
             <span class="item-content">WSS Demo Site (Wayback)</span>
